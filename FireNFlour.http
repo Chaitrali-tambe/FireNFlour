@@ -1,0 +1,6 @@
+@FireNFlour_HostAddress = http://localhost:5208
+
+GET {{FireNFlour_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
